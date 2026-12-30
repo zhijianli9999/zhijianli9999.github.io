@@ -10,11 +10,14 @@ pagination:
 taxonomies:
     tag: tags
 
+# no tagged content yet, so don't generate empty /tags/ pages
+disableKinds: ["taxonomy", "term"]
+
 menu:
     main:
         - name: Research
           url: papers/
-          weight: 2
+          weight: 1
         - name: CV
           url: cv.pdf
           weight: 2

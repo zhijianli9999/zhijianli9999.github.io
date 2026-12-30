@@ -72,6 +72,17 @@
     font-size: var(--entrysize);
 }
 
+/* no summary between title and authors */
+.entry-header + .entry-footer {
+    margin-top: 12px;
+}
+
+.entry-status {
+    margin-top: 4px;
+    color: var(--secondary);
+    font-style: italic;
+}
+
 .entry-link {
     position: absolute;
     left: 0;

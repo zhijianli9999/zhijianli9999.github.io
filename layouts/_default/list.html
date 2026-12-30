@@ -72,6 +72,10 @@
   {{- if not (.Param "hideMeta") }}
   <footer class="entry-footer">
     {{- partial "post_meta.html" . -}}
+    {{- /* Show plain-text status (e.g. R&R); linked editPost entries stay on the paper page, since the card itself is one big link */}}
+    {{- if and .Params.editPost.Text (not .Params.editPost.URL) }}
+    <div class="entry-status">{{ .Params.editPost.Text }}</div>
+    {{- end }}
   </footer>
   {{- end }}
   <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
